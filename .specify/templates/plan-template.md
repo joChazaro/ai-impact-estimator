@@ -40,7 +40,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Verify compliance with constitution principles:
+- **Code Quality Standards**: Architecture supports maintainability, complexity limits, documentation requirements
+- **Testing Excellence**: Test strategy defined (unit, integration, contract tests), TDD approach confirmed, coverage targets set
+- **User Experience Consistency**: User journeys mapped, error handling patterns defined, accessibility requirements identified
+
+Document any principle conflicts and required justifications.
 
 ## Project Structure
 

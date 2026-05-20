@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "carbonIntensity": {
+    "region": "GLOBAL",
+    "gCO2ePerKWh": 475,
+    "source": "IEA Global Average 2023"
+  },
+  "thresholds": {
+    "costWarning": 10.0,
+    "energyWarning": 5.0,
+    "carbonWarning": 2.5,
+    "waterWarning": 50.0
+  },
+  "reportFormat": "detailed",
+  "autoReportOnExit": true,
+  "phaseDetection": {
+    "enabled": true,
+    "confidence": "medium"
+  },
+  "notifications": {
+    "thresholdWarnings": true,
+    "sessionSummary": true
+  },
+  "privacy": {
+    "saveInteractionContent": false,
+    "anonymizeFilePaths": false
+  }
+}

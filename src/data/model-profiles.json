@@ -1,0 +1,284 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-05-20",
+  "models": [
+    {
+      "modelId": "gpt-4-turbo",
+      "provider": "openai",
+      "displayName": "GPT-4 Turbo",
+      "pricing": {
+        "promptTokenCost": 0.00001,
+        "completionTokenCost": 0.00003,
+        "currency": "USD"
+      },
+      "energy": {
+        "energyPerPromptToken": 0.000001,
+        "energyPerCompletionToken": 0.000002,
+        "unit": "kWh",
+        "pue": 1.2,
+        "includesClientSide": true
+      },
+      "carbon": {
+        "useRegionalIntensity": true,
+        "datacenterRegion": "US-WEST",
+        "defaultIntensity": 350.0,
+        "unit": "gCO2e/kWh"
+      },
+      "water": {
+        "waterPerKWh": 1.8,
+        "unit": "liters",
+        "datacenterType": "hyperscale"
+      },
+      "confidence": 0.85,
+      "source": "OpenAI API Documentation + Industry Estimates"
+    },
+    {
+      "modelId": "gpt-3.5-turbo",
+      "provider": "openai",
+      "displayName": "GPT-3.5 Turbo",
+      "pricing": {
+        "promptTokenCost": 0.0000005,
+        "completionTokenCost": 0.0000015,
+        "currency": "USD"
+      },
+      "energy": {
+        "energyPerPromptToken": 0.0000002,
+        "energyPerCompletionToken": 0.0000005,
+        "unit": "kWh",
+        "pue": 1.2,
+        "includesClientSide": true
+      },
+      "carbon": {
+        "useRegionalIntensity": true,
+        "datacenterRegion": "US-WEST",
+        "defaultIntensity": 350.0,
+        "unit": "gCO2e/kWh"
+      },
+      "water": {
+        "waterPerKWh": 1.8,
+        "unit": "liters",
+        "datacenterType": "hyperscale"
+      },
+      "confidence": 0.9,
+      "source": "OpenAI API Documentation + Industry Estimates"
+    },
+    {
+      "modelId": "claude-3-opus",
+      "provider": "anthropic",
+      "displayName": "Claude 3 Opus",
+      "pricing": {
+        "promptTokenCost": 0.000015,
+        "completionTokenCost": 0.000075,
+        "currency": "USD"
+      },
+      "energy": {
+        "energyPerPromptToken": 0.0000015,
+        "energyPerCompletionToken": 0.0000025,
+        "unit": "kWh",
+        "pue": 1.15,
+        "includesClientSide": true
+      },
+      "carbon": {
+        "useRegionalIntensity": true,
+        "datacenterRegion": "US-EAST",
+        "defaultIntensity": 400.0,
+        "unit": "gCO2e/kWh"
+      },
+      "water": {
+        "waterPerKWh": 1.5,
+        "unit": "liters",
+        "datacenterType": "hyperscale"
+      },
+      "confidence": 0.8,
+      "source": "Anthropic Pricing + Industry Estimates"
+    },
+    {
+      "modelId": "claude-3-sonnet",
+      "provider": "anthropic",
+      "displayName": "Claude 3 Sonnet",
+      "pricing": {
+        "promptTokenCost": 0.000003,
+        "completionTokenCost": 0.000015,
+        "currency": "USD"
+      },
+      "energy": {
+        "energyPerPromptToken": 0.0000008,
+        "energyPerCompletionToken": 0.000001,
+        "unit": "kWh",
+        "pue": 1.15,
+        "includesClientSide": true
+      },
+      "carbon": {
+        "useRegionalIntensity": true,
+        "datacenterRegion": "US-EAST",
+        "defaultIntensity": 400.0,
+        "unit": "gCO2e/kWh"
+      },
+      "water": {
+        "waterPerKWh": 1.5,
+        "unit": "liters",
+        "datacenterType": "hyperscale"
+      },
+      "confidence": 0.8,
+      "source": "Anthropic Pricing + Industry Estimates"
+    },
+    {
+      "modelId": "claude-3-haiku",
+      "provider": "anthropic",
+      "displayName": "Claude 3 Haiku",
+      "pricing": {
+        "promptTokenCost": 0.00000025,
+        "completionTokenCost": 0.00000125,
+        "currency": "USD"
+      },
+      "energy": {
+        "energyPerPromptToken": 0.0000001,
+        "energyPerCompletionToken": 0.0000003,
+        "unit": "kWh",
+        "pue": 1.15,
+        "includesClientSide": true
+      },
+      "carbon": {
+        "useRegionalIntensity": true,
+        "datacenterRegion": "US-EAST",
+        "defaultIntensity": 400.0,
+        "unit": "gCO2e/kWh"
+      },
+      "water": {
+        "waterPerKWh": 1.5,
+        "unit": "liters",
+        "datacenterType": "hyperscale"
+      },
+      "confidence": 0.8,
+      "source": "Anthropic Pricing + Industry Estimates"
+    },
+    {
+      "modelId": "github-copilot",
+      "provider": "github",
+      "displayName": "GitHub Copilot",
+      "pricing": {
+        "promptTokenCost": 0.0,
+        "completionTokenCost": 0.0,
+        "currency": "USD",
+        "subscriptionModel": true,
+        "monthlyCost": 10.0
+      },
+      "energy": {
+        "energyPerPromptToken": 0.0000005,
+        "energyPerCompletionToken": 0.000001,
+        "unit": "kWh",
+        "pue": 1.2,
+        "includesClientSide": true
+      },
+      "carbon": {
+        "useRegionalIntensity": true,
+        "datacenterRegion": "US-WEST",
+        "defaultIntensity": 350.0,
+        "unit": "gCO2e/kWh"
+      },
+      "water": {
+        "waterPerKWh": 1.8,
+        "unit": "liters",
+        "datacenterType": "hyperscale"
+      },
+      "confidence": 0.7,
+      "source": "Industry Estimates (based on Codex model family)"
+    },
+    {
+      "modelId": "llama-2-70b",
+      "provider": "meta",
+      "displayName": "Llama 2 70B",
+      "pricing": {
+        "promptTokenCost": 0.0,
+        "completionTokenCost": 0.0,
+        "currency": "USD",
+        "notes": "Open source - costs vary by hosting"
+      },
+      "energy": {
+        "energyPerPromptToken": 0.0000008,
+        "energyPerCompletionToken": 0.0000015,
+        "unit": "kWh",
+        "pue": 1.1,
+        "includesClientSide": true
+      },
+      "carbon": {
+        "useRegionalIntensity": true,
+        "datacenterRegion": "GLOBAL",
+        "defaultIntensity": 475.0,
+        "unit": "gCO2e/kWh"
+      },
+      "water": {
+        "waterPerKWh": 1.2,
+        "unit": "liters",
+        "datacenterType": "on-premise"
+      },
+      "confidence": 0.6,
+      "source": "Community Benchmarks + Industry Estimates"
+    },
+    {
+      "modelId": "mistral-large",
+      "provider": "mistral",
+      "displayName": "Mistral Large",
+      "pricing": {
+        "promptTokenCost": 0.000008,
+        "completionTokenCost": 0.000024,
+        "currency": "USD"
+      },
+      "energy": {
+        "energyPerPromptToken": 0.0000012,
+        "energyPerCompletionToken": 0.000002,
+        "unit": "kWh",
+        "pue": 1.15,
+        "includesClientSide": true
+      },
+      "carbon": {
+        "useRegionalIntensity": true,
+        "datacenterRegion": "EU-WEST",
+        "defaultIntensity": 300.0,
+        "unit": "gCO2e/kWh"
+      },
+      "water": {
+        "waterPerKWh": 1.4,
+        "unit": "liters",
+        "datacenterType": "hyperscale"
+      },
+      "confidence": 0.75,
+      "source": "Mistral API Documentation + Industry Estimates"
+    },
+    {
+      "modelId": "unknown",
+      "provider": "unknown",
+      "displayName": "Unknown Model",
+      "pricing": {
+        "promptTokenCost": 0.000002,
+        "completionTokenCost": 0.000006,
+        "currency": "USD"
+      },
+      "energy": {
+        "energyPerPromptToken": 0.0000005,
+        "energyPerCompletionToken": 0.000001,
+        "unit": "kWh",
+        "pue": 1.2,
+        "includesClientSide": true
+      },
+      "carbon": {
+        "useRegionalIntensity": true,
+        "datacenterRegion": "GLOBAL",
+        "defaultIntensity": 475.0,
+        "unit": "gCO2e/kWh"
+      },
+      "water": {
+        "waterPerKWh": 1.5,
+        "unit": "liters",
+        "datacenterType": "average"
+      },
+      "confidence": 0.4,
+      "source": "Conservative Industry Average for Medium-Sized Models"
+    }
+  ],
+  "metadata": {
+    "totalModels": 9,
+    "updateFrequency": "monthly",
+    "contributionUrl": "https://github.com/your-org/ai-impact-estimator/blob/main/CONTRIBUTING.md#model-profiles"
+  }
+}
